@@ -1,3 +1,3 @@
-### # ## Welcome to the DataScience wiki!
+###Welcome to the DataScience wiki!
 
 
